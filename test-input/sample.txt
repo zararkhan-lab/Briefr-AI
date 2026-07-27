@@ -1,0 +1,12 @@
+Client: ABC Manufacturing
+
+Need:
+- AI chatbot
+- SOC2 compliance
+- Internal knowledge base
+
+Budget:
+$75,000
+
+Timeline:
+3 months

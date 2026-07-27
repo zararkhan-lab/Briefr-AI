@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..800;1,400..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FF6200;
+  --color-primary-light: #FF8B3D;
+  --color-secondary: #FF8B3D;
+  --color-bg-light: #FAFAF8;
+  --color-text-dark: #111111;
+  --color-text-muted: #666666;
+  --color-border-light: #ECECEC;
+  --color-success-green: #22C55E;
+  --color-warning-orange: #F59E0B;
+  --color-error-red: #EF4444;
+  --color-card-white: #FFFFFF;
+  
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  
+  --radius-3xl: 24px;
+  --radius-4xl: 32px;
+  
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-slow: pulseSlow 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-fade-in-up: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes pulseSlow {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Premium Layout & Styling System overrides */
+:root {
+  --background: #FAFAF8;
+  --foreground: #111111;
+}
+
+body {
+  font-family: var(--font-inter), system-ui, sans-serif;
+  background-color: #FAFAF8;
+  color: #111111;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAFAF8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ECECEC;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D8D8D8;
+}
+
+/* Luxury card shadow style */
+.luxury-shadow {
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.015), 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.luxury-shadow-hover:hover {
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.03), 0 1px 5px rgba(0, 0, 0, 0.02);
+}
+
+/* Notion-style editor text controls styling */
+.notion-editor h1 {
+  font-family: var(--font-playfair), serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  color: #111111;
+}
+
+.notion-editor h2 {
+  font-family: var(--font-playfair), serif;
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #111111;
+}
+
+.notion-editor h3 {
+  font-family: var(--font-playfair), serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  color: #111111;
+}
+
+.notion-editor p {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+  color: #333333;
+}
+
+.notion-editor ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.notion-editor ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.notion-editor li {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: #333333;
+  margin-bottom: 0.25rem;
+}
+
+.notion-editor table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+.notion-editor th {
+  background-color: #FAFAF8;
+  border: 1px solid #ECECEC;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+.notion-editor td {
+  border: 1px solid #ECECEC;
+  padding: 0.5rem 0.75rem;
+}
+
+.notion-editor blockquote {
+  border-left: 4px solid #FF6200;
+  padding-left: 1rem;
+  font-style: italic;
+  color: #666666;
+  margin-bottom: 1rem;
+}
+
+.notion-editor code {
+  background-color: #FAFAF8;
+  padding: 0.2rem 0.4rem;
+  font-family: monospace;
+  font-size: 0.9rem;
+  border-radius: 4px;
+}

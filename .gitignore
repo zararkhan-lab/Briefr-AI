@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# environment
+.env
+.env.local
+
+# uploads
+uploads/
+
+# generated files
+output/
+
+# logs
+npm-debug.log*
